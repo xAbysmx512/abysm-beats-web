@@ -33,8 +33,10 @@ body {
 }
 
 .btn {
-  display: inline-block;
-  padding: 0.8rem 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .8rem 1.5rem;
   border-radius: 8px;
   font-weight: 600;
   text-decoration: none;
@@ -43,3 +45,55 @@ body {
 
 .btn--primary { background: var(--grad-text); color: white; }
 .btn--ghost { border: 1px solid rgba(255,255,255,0.1); color: var(--clr-text); }
+
+/* Beats Section */
+.beats { padding-block: 4rem; }
+.section-header { text-align: center; margin-bottom: 3rem; }
+.section-eyebrow { color: var(--clr-purple); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
+.section-title { font-size: 2.5rem; margin-top: 0.5rem; }
+
+.beats__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.beat-card {
+  background: #111;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(168, 85, 247, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.beat-card:hover { transform: translateY(-5px); }
+.beat-card__cover { position: relative; aspect-ratio: 1; }
+.beat-card__meta { padding: 1.5rem; }
+.beat-card__title { font-size: 1.25rem; margin-bottom: 0.25rem; }
+.beat-card__producer { color: #888; font-size: 0.9rem; }
+.beat-card__tags { margin-bottom: 0.5rem; }
+.tag { background: rgba(168, 85, 247, 0.1); color: var(--clr-purple); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem; }
+
+.beat-card__controls {
+  padding: 0 1.5rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.play-btn {
+  background: var(--clr-purple);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  border: none;
+  cursor: pointer;
+}
+
+.beat-card__price-group { text-align: right; }
+.beat-card__price { display: block; font-weight: bold; margin-bottom: 0.5rem; }
