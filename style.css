@@ -1,9 +1,9 @@
 :root {
   --clr-void: #0a0a0a;
-  --clr-purple: #a855f7;
-  --clr-red: #c4161c;
+  --clr-accent: #e11d26;
+  --clr-red: #e11d26;
   --clr-text: #e2e8f0;
-  --grad-text: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
+  --grad-text: linear-gradient(135deg, #e11d26 0%, #ff6a1a 100%);
 }
 
 * { box-sizing: border-box; }
@@ -24,13 +24,12 @@ body {
 }
 .nav { display: flex; align-items: center; justify-content: space-between; padding-block: 0.8rem; }
 .nav__logo { display: flex; align-items: center; gap: .6rem; color: #fff; text-decoration: none; font-weight: 700; letter-spacing: 2px; }
-.logo-img { height: 38px; width: auto; filter: drop-shadow(0 0 8px rgba(196,22,28,.6)); }
+.logo-img { height: 38px; width: auto; filter: drop-shadow(0 0 8px rgba(225,29,38,.6)); }
 .logo-accent { color: var(--clr-red); }
 .nav__links { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
 .nav__link { color: var(--clr-text); text-decoration: none; font-size: .9rem; }
-.nav__link--cta { color: var(--clr-purple); }
+.nav__link--cta { color: var(--clr-accent); }
 
-/* Header banner: ABYSMX poster */
 .hero {
   position: relative;
   overflow: hidden;
@@ -66,10 +65,10 @@ body {
 
 .beats { padding-block: 4rem; }
 .section-header { text-align: center; margin-bottom: 3rem; }
-.section-eyebrow { color: var(--clr-purple); text-transform: uppercase; font-size: .8rem; letter-spacing: 1px; margin: 0; }
+.section-eyebrow { color: var(--clr-accent); text-transform: uppercase; font-size: .8rem; letter-spacing: 1px; margin: 0; }
 .section-title { font-size: 2.5rem; margin: .5rem 0 0; }
 .beats__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; }
-.beat-card { background: #111; border-radius: 12px; overflow: hidden; border: 1px solid rgba(168,85,247,.2); transition: transform .3s ease; }
+.beat-card { background: #111; border-radius: 12px; overflow: hidden; border: 1px solid rgba(225,29,38,.25); transition: transform .3s ease; }
 .beat-card:hover { transform: translateY(-5px); }
 .beat-card__cover { aspect-ratio: 1; }
 .beat-card__cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -77,9 +76,9 @@ body {
 .beat-card__title { font-size: 1.25rem; margin: 0 0 .25rem; }
 .beat-card__producer { color: #888; font-size: .9rem; margin: 0; }
 .beat-card__tags { margin-bottom: .5rem; }
-.tag { background: rgba(168,85,247,.1); color: var(--clr-purple); padding: .2rem .6rem; border-radius: 4px; font-size: .75rem; }
+.tag { background: rgba(225,29,38,.12); color: var(--clr-accent); padding: .2rem .6rem; border-radius: 4px; font-size: .75rem; }
 .beat-card__controls { padding: 0 1.5rem 1.5rem; display: flex; align-items: center; justify-content: space-between; }
-.play-btn { background: var(--clr-purple); color: #fff; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; border: none; cursor: pointer; }
+.play-btn { background: var(--clr-accent); color: #fff; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; border: none; cursor: pointer; }
 .beat-card__price-group { text-align: right; }
 .beat-card__price { display: block; font-weight: bold; margin-bottom: .5rem; }
 
